@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Portfolio personal developer — karya, keterampilan, dan perjalanan belajar di bidang PPLG.">
+  <title>Portfolio — Developer in Progress</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body class="is-loading">
+  <div class="page-loader" aria-hidden="true"><span class="loader-mark">U<span>R</span></span><span class="loader-line"></span></div>
+  <a class="skip-link" href="#main" data-i18n="skip">Lewati ke konten</a>
+
+  <header class="site-header">
+    <nav class="nav-shell container" aria-label="Navigasi utama">
+      <a class="wordmark" href="#home" aria-label="Kembali ke beranda — UntungRahman">U<span>R</span></a>
+      <button class="menu-toggle icon-button" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="primary-navigation">
+        <i data-lucide="menu"></i>
+      </button>
+      <div class="nav-links" id="primary-navigation">
+        <a href="#about" data-i18n="navAbout">Tentang</a>
+        <a href="#skills" data-i18n="navSkills">Keahlian</a>
+        <a href="#projects" data-i18n="navProjects">Proyek</a>
+        <a href="#journey" data-i18n="navJourney">Perjalanan</a>
+        <a href="#contact" data-i18n="navContact">Kontak</a>
+        <div class="nav-tools">
+          <button class="language-toggle" type="button" aria-label="Switch language">EN</button>
+          <button class="theme-toggle icon-button" type="button" aria-label="Aktifkan tema terang"><i data-lucide="sun"></i></button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" id="home">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span><span data-i18n="heroStatus">TERBUKA UNTUK BELAJAR & BERKOLABORASI</span></p>
+          <h1 data-i18n-html="heroTitle">Membangun ide<br>menjadi <span class="accent-text">karya</span></h1>
+          <p class="hero-intro" data-i18n="heroIntro">Halo, saya <strong>Untung Aziburrahman
+
+          </strong> — siswa PPLG yang tertarik pada web development dan senang belajar dengan membuat sesuatu.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects"><span data-i18n="exploreWork">Jelajahi karya</span><i data-lucide="arrow-up-right"></i></a>
+            <a class="button button-quiet" href="#contact"><span data-i18n="contactMe">Hubungi saya</span><i data-lucide="move-up-right"></i></a>
+          </div>
+          <div class="hero-meta"><span><i data-lucide="map-pin"></i><span data-i18n="locationPlaceholder">Kab. Banjar, Kalimantan Selatan, Indonesia</span></span><span class="meta-divider"></span><span data-i18n="studentLabel">Siswa PPLG · Portfolio belajar</span></div>
+        </div>
+        <div class="hero-visual" aria-label="Ilustrasi avatar profil placeholder">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+          <div class="profile-card">
+            <div class="profile-card-top"><span class="window-dots"><b></b><b></b><b></b></span><span>profile.js</span><i data-lucide="ellipsis"></i></div>
+            <div class="avatar-art"><img class="avatar-image" src="assets/images/Untung Aziburrahman.png" alt="Ilustrasi avatar profil sementara; ganti dengan foto profil Anda"><span class="avatar-spark spark-one">✳</span><span class="avatar-spark spark-two">+</span></div>
+            <div class="profile-caption"><span class="caption-label" data-i18n="currently">SEDANG BELAJAR</span><strong>const <span>developer</span> = "in progress";</strong></div>
+          </div>
+          <div class="floating-chip chip-code"><i data-lucide="code-2"></i><span>Clean code<br><small>one step at a time</small></span></div>
+          <div class="floating-chip chip-school"><i data-lucide="graduation-cap"></i><span>PPLG<br><small data-i18n="learningEveryday">belajar setiap hari</small></span></div>
+          <span class="visual-cross cross-one">✳</span><span class="visual-cross cross-two">✳</span>
+        </div>
+        <a class="scroll-cue" href="#about"><span data-i18n="scrollToExplore">GULIR UNTUK MENJELAJAH</span><i data-lucide="arrow-down"></i></a>
+      </div>
+    </section>
+
+    <section class="about section-shell section-border" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span class="section-index">01</span><span data-i18n="aboutEyebrow">SEDIKIT TENTANG SAYA</span></p>
+          <h2 data-i18n-html="aboutTitle">Rasa ingin tahu, lalu<br><span class="muted-heading">baris demi baris.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="large-copy" data-i18n-html="aboutLead">Saya sedang menempuh pendidikan <strong>PPLG</strong> dan mengeksplorasi cara teknologi bisa membuat hal sehari-hari terasa lebih baik.</p>
+            <p data-i18n="aboutBody">Saat ini saya membangun fondasi melalui latihan, proyek demo, dan eksperimen mandiri. Saya percaya proses belajar yang jujur, rasa ingin tahu, dan kebiasaan menyelesaikan hal kecil adalah awal yang baik untuk menjadi developer.</p>
+            <a class="text-link" href="#journey"><span data-i18n="moreMyJourney">Lihat perjalanan saya</span><i data-lucide="arrow-right"></i></a>
+          </div>
+          <div class="about-facts reveal">
+            <div class="fact-row"><span data-i18n="factBased">LOKASI</span><strong>Kab. Banjar, Kalimantan Selatan, Indonesia</strong><i data-lucide="map-pin"></i></div>
+            <div class="fact-row"><span data-i18n="factEducation">PENDIDIKAN</span><strong>[Nama Sekolah] · PPLG</strong><i data-lucide="book-open"></i></div>
+            <div class="fact-row"><span data-i18n="factFocus">FOKUS SAAT INI</span><strong data-i18n="factFocusValue">Web development</strong><i data-lucide="panels-top-left"></i></div>
+            <div class="fact-row"><span data-i18n="factGoal">TUJUAN</span><strong data-i18n="factGoalValue">Terus tumbuh sebagai developer</strong><i data-lucide="move-up-right"></i></div>
+          </div>
+        </div>
+        <div class="stats-grid reveal" aria-label="Portfolio statistics">
+          <div class="stat-item"><strong><span class="stat-number" data-count="1">0</span></strong><span data-i18n="statProjects">contoh proyek demo</span></div>
+          <div class="stat-item"><strong><span class="stat-number" data-count="7">0</span></strong><span data-i18n="statTech">teknologi yang dipelajari</span></div>
+          <div class="stat-item"><strong><span class="stat-number" data-count="2">0</span></strong><span data-i18n="statLanguages">bahasa portfolio</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section-shell section-border" id="skills">
+      <div class="container">
+        <div class="section-heading section-heading-row reveal">
+          <div><p class="eyebrow"><span class="section-index">02</span><span data-i18n="skillsEyebrow">ALAT & KEMAMPUAN</span></p><h2 data-i18n-html="skillsTitle">Sedang dibangun.<br><span class="muted-heading">Terus berkembang.</span></h2></div>
+          <p class="heading-aside" data-i18n="skillsNote">Level adalah estimasi belajar mandiri saat ini—bukan sertifikasi. Edit agar sesuai kemampuan sebenarnya.</p>
+        </div>
+        <div class="skills-layout">
+          <div class="skill-panel reveal">
+            <div class="panel-heading"><i data-lucide="terminal"></i><h3 data-i18n="technicalSkills">Teknis</h3><span>01 — 07</span></div>
+            <div class="skill-list">
+              <div class="skill-item"><div><span>HTML</span><small data-i18n="levelGrowing">Berkembang</small></div><div class="skill-track"><span style="--level:68%"></span></div></div>
+              <div class="skill-item"><div><span>CSS</span><small data-i18n="levelGrowing">Berkembang</small></div><div class="skill-track"><span style="--level:60%"></span></div></div>
+              <div class="skill-item"><div><span>JavaScript</span><small data-i18n="levelLearning">Sedang belajar</small></div><div class="skill-track"><span style="--level:42%"></span></div></div>
+              <div class="skill-item"><div><span>Python</span><small data-i18n="levelLearning">Sedang belajar</small></div><div class="skill-track"><span style="--level:36%"></span></div></div>
+              <div class="skill-item"><div><span>PHP</span><small data-i18n="levelLearning">Sedang belajar</small></div><div class="skill-track"><span style="--level:28%"></span></div></div>
+              <div class="skill-item"><div><span>Git & GitHub</span><small data-i18n="levelLearning">Sedang belajar</small></div><div class="skill-track"><span style="--level:40%"></span></div></div>
+              <div class="skill-item"><div><span data-i18n="database">Database</span><small data-i18n="levelLearning">Sedang belajar</small></div><div class="skill-track"><span style="--level:30%"></span></div></div>
+            </div>
+          </div>
+          <div class="soft-panel reveal">
+            <div class="panel-heading"><i data-lucide="sparkles"></i><h3 data-i18n="softSkills">Soft skills</h3></div>
+            <p class="soft-intro" data-i18n="softIntro">Kebiasaan yang terus saya latih dalam belajar dan bekerja bersama orang lain.</p>
+            <div class="soft-tags"><span><i data-lucide="messages-square"></i><span data-i18n="communication">Komunikasi</span></span><span><i data-lucide="users-round"></i><span data-i18n="teamwork">Kerja tim</span></span><span><i data-lucide="lightbulb"></i><span data-i18n="problemSolving">Pemecahan masalah</span></span><span><i data-lucide="clock-3"></i><span data-i18n="timeManagement">Manajemen waktu</span></span></div>
+            <div class="soft-note"><i data-lucide="info"></i><span data-i18n="softNote">Kemampuan nonteknis juga tumbuh lewat latihan dan pengalaman.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section-shell section-border" id="projects">
+      <div class="container">
+        <div class="section-heading section-heading-row reveal">
+          <div><p class="eyebrow"><span class="section-index">03</span><span data-i18n="projectsEyebrow">KARYA PILIHAN</span></p><h2 data-i18n-html="projectsTitle">Konsep yang jadi<br><span class="muted-heading">ruang untuk mencoba.</span></h2></div>
+        </div>
+        <div class="project-controls reveal">
+          <label class="search-box"><i data-lucide="search"></i><input id="project-search" type="search" placeholder="Cari proyek..." data-i18n-placeholder="searchPlaceholder" aria-label="Cari proyek"></label>
+          <div class="filter-list" role="group" aria-label="Filter kategori proyek">
+            <button class="filter-chip is-active" type="button" data-filter="all" data-i18n="filterAll" aria-pressed="true">Semua</button>
+            <button class="filter-chip" type="button" data-filter="web" data-i18n="filterWeb" aria-pressed="false">Web</button>
+            <button class="filter-chip" type="button" data-filter="mobile" data-i18n="filterMobile" aria-pressed="false">Mobile</button>
+            <button class="filter-chip" type="button" data-filter="game" data-i18n="filterGame" aria-pressed="false">Game</button>
+            <button class="filter-chip" type="button" data-filter="uiux" data-i18n="filterUiux" aria-pressed="false">UI/UX</button>
+          </div>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal" data-category="game" data-search="catch the fruits fruit catching game">
+            <button class="project-art art-study" type="button" data-project="catchthefruits" aria-label="Lihat detail Catch The Fruits"><img src="assets/images/Screenshot 2026-11-26 191330.png" alt="Tampilan dashboard Catch The Fruits"><span class="art-label">GAME SCRATCH</span><span class="art-corner"><i data-lucide="arrow-up-right"></i></span></button>
+            <div class="project-info"><div class="project-topline"><span data-i18n="categoryGame">GAME DEVELOPMENT</span><span class="project-index">01</span></div><h3>Catch The Fruits
+
+            </h3><p data-i18n="catchthefruitsDesc">sebuah game tentang menangkap buah ke keranjang dan mendapatkan poin sebanyaknya, tetapi jika tidak sengaja mengambil bola maka akan mengurangi jumlah hati.</p><div class="tech-tags"><span>SCRATCH</span></div><div class="project-actions"><a class="project-link project-demo" href="#contact" data-project-link="catchthefruits" data-i18n="liveDemo">Main Game</a><button class="details-link" type="button" data-project="catchthefruits"><span data-i18n="viewDetails">Detail</span><i data-lucide="arrow-up-right"></i></button></div></div>
+          </article>
+          <p class="empty-state" hidden data-i18n="noProjects">Tidak ada proyek yang cocok dengan pencarian.</p>
+        </div>
+        <p class="placeholder-footnote"><i data-lucide="info"></i><span data-i18n="projectPlaceholderNote">Game Scratch dapat dibuka melalui tautan proyek.</span></p>
+      </div>
+    </section>
+
+    <section class="journey section-shell section-border" id="journey">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow"><span class="section-index">04</span><span data-i18n="journeyEyebrow">BELAJAR & BERTUMBUH</span></p><h2 data-i18n-html="journeyTitle">Perjalanan masih<br><span class="muted-heading">terus ditulis.</span></h2><p class="journey-intro" data-i18n="journeyIntro">Ruang untuk pengalaman, aktivitas, dan hal-hal yang dipelajari sepanjang perjalanan.</p></div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><span class="timeline-marker"><i data-lucide="graduation-cap"></i></span><div class="timeline-date" data-i18n="now">SAAT INI</div><div class="timeline-content"><div class="timeline-title"><h3 data-i18n="schoolTitle">Pendidikan PPLG</h3><span class="timeline-badge" data-i18n="schoolBadge">EDUCATION</span></div><p data-i18n="schoolDesc">[Nama Sekolah] · Pengembangan Perangkat Lunak dan Gim. Periode: 2026 mulai – perkiraan lulus].</p></div></article>
+          <article class="timeline-item reveal"><span class="timeline-marker"><i data-lucide="trophy"></i></span><div class="timeline-date" data-i18n="activitiesDate">KEGIATAN</div><div class="timeline-content"><div class="timeline-title"><h3 data-i18n="activitiesTitle">Organisasi & aktivitas</h3><span class="timeline-badge timeline-badge-muted" data-i18n="activitiesBadge">OSIS · ENGLISH CLUB</span></div><p data-i18n="activitiesDesc">Saya mengikuti OSIS untuk belajar berorganisasi dan bekerja sama. Saya juga mengikuti English Club untuk berlatih bahasa Inggris dan meningkatkan kepercayaan diri saat berkomunikasi.</p></div></article>
+        </div>
+        <article class="certificate-card reveal">
+          <div class="certificate-icon"><i data-lucide="badge-check"></i></div>
+          <div class="certificate-info">
+            <span class="certificate-label" data-i18n="certificates">SERTIFIKAT & PENGHARGAAN</span>
+            <h3 data-i18n="certTitlePlaceholder">HTML Fundamentals</h3>
+            <p data-i18n="certIssuerPlaceholder">Penerbit: [Nama Penerbit] · [Tahun]</p>
+          </div>
+          <a class="certificate-preview" href="assets/images/certificates/page_1.jpeg" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="certificateLinkLabel">
+            <img src="assets/images/certificates/page_1.jpeg" alt="Placeholder sertifikat — ganti dengan gambar sertifikat asli Anda" data-i18n-alt="certificateImageAlt">
+            <span data-i18n="certificateImage">GAMBAR SERTIFIKAT</span>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section-shell section-border" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-copy reveal"><p class="eyebrow"><span class="section-index">05</span><span data-i18n="contactEyebrow">MARI TERHUBUNG</span></p><h2 data-i18n-html="contactTitle">Punya ide?<br><span class="accent-text">Mari bicara.</span></h2><p data-i18n="contactIntro">Terbuka untuk obrolan seputar belajar, kolaborasi proyek, atau sekadar bertukar ide.</p><a class="contact-email" href="mailto:[email-anda@example.com]">[email-anda@example.com]<i data-lucide="arrow-up-right"></i></a><div class="social-links"><a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub placeholder"><i data-lucide="code-xml"></i><span>GitHub</span></a></div></div>
+          <form class="contact-form reveal" id="contact-form">
+            <div class="form-heading"><h3 data-i18n="sendMessage">Kirim pesan</h3><span><i data-lucide="lock-keyhole"></i><span data-i18n="formPrivacy">Terbuka di aplikasi email Anda</span></span></div>
+            <label for="contact-name" data-i18n="yourName">Nama Anda</label><input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="100" placeholder="Nama" data-i18n-placeholder="namePlaceholder">
+            <label for="contact-email" data-i18n="yourEmail">Email Anda</label><input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="160" placeholder="nama@email.com" data-i18n-placeholder="emailPlaceholder">
+            <label for="contact-message" data-i18n="yourMessage">Pesan</label><textarea id="contact-message" name="message" rows="4" required maxlength="2000" placeholder="Ceritakan apa yang ada di pikiran Anda..." data-i18n-placeholder="messagePlaceholder"></textarea>
+            <button class="button button-primary form-submit" type="submit"><span data-i18n="sendEmail">Buka aplikasi email</span><i data-lucide="send"></i></button><p class="form-note" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing container reveal"><span class="closing-mark">✳</span><p data-i18n="closingLine">Dibuat dengan rasa ingin tahu <span>dan banyak kopi.</span></p><span class="closing-mark">✳</span></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main"><a class="wordmark" href="#home" aria-label="NewDev">ND</a><span data-i18n="footerLine">Portfolio belajar · Dibuat dengan HTML, CSS & JavaScript</span><nav aria-label="Navigasi footer"><a href="#about" data-i18n="navAbout">Tentang</a><a href="#projects" data-i18n="navProjects">Proyek</a><a href="#contact" data-i18n="navContact">Kontak</a></nav></div>
+    <div class="container footer-bottom"><span>© <span id="current-year"></span> <span id="footer-name">[Nama Anda]</span>. <span data-i18n="rights">Hak cipta dilindungi.</span></span><a href="https://github.com/" target="_blank" rel="noopener noreferrer"><i data-lucide="code-xml"></i> GitHub <i data-lucide="arrow-up-right"></i></a><button id="download-cv" type="button"><i data-lucide="download"></i><span data-i18n="downloadCv">Unduh CV (PDF)</span></button></div>
+  </footer>
+
+  <button class="back-to-top icon-button" type="button" aria-label="Kembali ke atas"><i data-lucide="arrow-up"></i></button>
+
+  <dialog class="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell"><button class="dialog-close icon-button" type="button" aria-label="Tutup detail proyek"><i data-lucide="x"></i></button><p class="eyebrow"><span class="section-index">PROJECT NOTE</span></p><h2 id="dialog-title"></h2><p class="dialog-description"></p><div class="dialog-grid"></div><div class="dialog-actions"><a class="button button-primary dialog-demo" href="#contact" data-i18n="liveDemo">Main Game</a></div></div>
+  </dialog>
+</body>
+</html>
